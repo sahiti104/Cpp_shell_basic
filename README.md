@@ -1,6 +1,10 @@
 # C++ shell
 Entirely built in C++17
 
+## Installations Required
+- C++ compiler (g++)
+- Make
+  
 ## Features
 - Execute system commands 
 - change directories using cd
