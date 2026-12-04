@@ -1,7 +1,7 @@
-# myshell
+# C++ shell
 Entirely built in C++17
 
-Features
+# Features
 Execute system commands 
 change directories using cd
 
