@@ -1,5 +1,5 @@
 # C++ shell
-Entirely built in C++17
+Entirely built in C++17 from scratch 
 
 ## Installations Required
 - C++ compiler (g++)
