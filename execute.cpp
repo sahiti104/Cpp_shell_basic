@@ -1,9 +1,16 @@
 #include "execute.h"
+#include "cd.h"
 #include <iostream>
 #include <unistd.h>
 #include <sys/wait.h>
 string executeCommand(vector<string> input){
     if(input.empty()) return "";
+    if (input[0] == "cd") {
+        if (input.size() == 1) return "Path not provided...\n";
+        changeDire(input[1]);
+        return "";
+    }
+
     pid_t pid = fork();
     if(pid == 0){
         char* args[input.size() + 1];
